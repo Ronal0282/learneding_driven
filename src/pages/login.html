@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar sesión | Learneding</title>
+  <link rel="stylesheet" href="../css/sign__login_workspace.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-card" aria-labelledby="login-title">
+      <a class="auth-brand" href="../../index.html" aria-label="Volver al inicio">
+        <span class="auth-brand-mark" aria-hidden="true">L</span>
+        <span>Learneding</span>
+      </a>
+
+      <header class="auth-header">
+        <p class="auth-eyebrow">Bienvenido de nuevo</p>
+        <h1 id="login-title">Inicia sesión</h1>
+        <p>Continúa aprendiendo inteligencia artificial.</p>
+      </header>
+
+      <form id="login-form" class="auth-form" action="../../index.html" method="get">
+        <div class="field">
+          <label for="login-name">Nombre o correo</label>
+          <input id="login-name" name="name" type="text" autocomplete="username" placeholder="tu@correo.com" required>
+        </div>
+
+        <div class="field">
+          <div class="field-label-row">
+            <label for="login-password">Contraseña</label>
+            <a href="#" class="forgot-link">¿Olvidaste tu contraseña?</a>
+          </div>
+          <div class="password-wrap">
+            <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Ingresa tu contraseña" minlength="6" required>
+            <button class="password-toggle" type="button" aria-label="Mostrar contraseña" aria-pressed="false" data-password-toggle="login-password">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <label class="remember-row">
+          <input type="checkbox" name="remember">
+          <span>Mantener mi sesión iniciada</span>
+        </label>
+
+        <button id="sign_up_login" class="auth-submit" type="submit">Iniciar sesión</button>
+      </form>
+
+      <p class="auth-switch">¿No tienes una cuenta? <a href="sign_up.html">Crear cuenta</a></p>
+    </section>
+  </main>
+
+  <main id="main_borders" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </main>
+  <svg id="svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 170 1340 134"><path fill="#0099ff" fill-opacity=".08" d="M0,160L80,165.3C160,171,320,181,480,202.7C640,224,800,256,960,250.7C1120,245,1280,203,1360,181.3L1440,160L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path></svg>
+  <script src="../main/auth.js"></script>
+</body>
+</html>
